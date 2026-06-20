@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Restaurant Menu Page</title>
+        <style>
+            body {background-color:rgb(255, 241, 212);}
+            h1 {text-align:center;
+                color:rgb(43, 43, 43);}
+            .food-cards {background-color:rgb(233, 200, 129);
+                margin:40px auto;
+                padding:5px;
+                display:flex;
+                flex-direction:row;
+                gap:30px;
+                border-radius:15px;
+                max-width:1000px;
+                } 
+            .card {display:flex;
+                flex-direction:column;
+                text-align:center;
+                background-color:rgb(255, 255, 255);
+                padding:10px;
+                margin:15px;
+                border-radius:5px;
+                width:30%;} 
+            button {background-color:rgb(182, 52, 52);
+                    padding:15px;
+                    color:white;
+                    border:none;
+                    border-radius:12px;
+                    cursor:pointer;
+                    margin-top:auto;}          
+        </style>
+    </head>
+    <body>
+        <h1>FAST FOOD MENU</h1>
+        <div class="food-cards">
+            <div class="card">
+                <h2>🍔Burger Card</h2>
+                <h3>Zinger Burger</h3>
+                <p>Price: $5</p>
+                <button onclick="orderburger()">ORDER NOW</button>
+            </div>
+            <div class="card">
+                <h2>🍕Pizza Card</h2>
+                <h3>Chicken Pizza</h3>
+                <p>Price: $10</p>
+                <button onclick="orderpizza()">ORDER NOW</button>
+            </div>
+            <div class="card">
+                <h2>🍟Fries Card</h2>
+                <h3>French Fries</h3>
+                <p>Price: $3</p>
+                <button onclick="orderfries()">ORDER NOW</button>
+            </div>
+        </div>
+        <script>
+          function orderburger() {
+            console.log("Burger Ordered!");
+          }
+          function orderpizza() {
+            console.log("Pizza Ordered!");
+          }
+          function orderfries() {
+            console.log("Fries Ordered!");
+          }
+        </script>
+    </body>
+</html>
